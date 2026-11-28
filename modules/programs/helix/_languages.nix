@@ -5,7 +5,9 @@
       comment-token = "#";
       language-servers = [ "nixd" ];
       auto-format = true;
-      formatter = { command = "nixfmt"; };
+      formatter = {
+        command = "nixfmt";
+      };
     }
 
     {

@@ -18,8 +18,8 @@
       };
 
       configFile.content = ''
-        eval "$(${lib.getExe pkgs.atuin} init fish)"
-        eval "$(${lib.getExe pkgs.zoxide} init fish)"
+        ${lib.getExe pkgs.atuin} init fish | source
+        ${lib.getExe pkgs.zoxide} init fish | source
       '';
     }
   );
