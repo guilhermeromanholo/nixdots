@@ -1,0 +1,10 @@
+[theme]
+mode = "dark"
+builtin = "gruvbox"
+
+[bar.default]
+position = "top"
+capsule = true
+start = ["launcher", "workspaces", "media"]
+center = ["clock"]
+end = ["tray", "network", "volume", "battery", "notifications", "session"]

@@ -23,9 +23,7 @@
       helix
     ];
 
-    packages = with pkgs; [
-      git
-    ];
+    packages = with pkgs; [ git ];
 
     file.home.".gitconfig".text = ''
       [user]

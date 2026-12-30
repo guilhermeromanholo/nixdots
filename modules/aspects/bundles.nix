@@ -14,6 +14,10 @@
       boot
       firmware
 
+      # Programs
+      # greeter
+      umbriel
+
       # Service
       podman
       openssh
