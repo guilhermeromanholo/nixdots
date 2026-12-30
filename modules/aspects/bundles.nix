@@ -12,12 +12,12 @@
 
       # System
       boot
-      audio
       firmware
 
       # Service
       podman
       openssh
+      pipewire
       printing
     ];
 
