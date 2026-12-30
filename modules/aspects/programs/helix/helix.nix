@@ -1,15 +1,14 @@
 {
   flake.modules.maid.helix = { pkgs, ... }: {
     packages = with pkgs; [
-      helix
-
       ty
       nixd
+      helix
     ];
 
     file.xdg_config = {
-      "helix/languages.toml" = ./languages.toml;
-      "helix/config.toml" = toString ./config.toml;
+      "helix/config.toml".source = ./config.toml;
+      "helix/languages.toml".source = ./languages.toml;
     };
   };
 }
