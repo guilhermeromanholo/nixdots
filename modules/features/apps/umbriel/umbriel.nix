@@ -11,6 +11,7 @@
     imports = with self.modules.maid; [
       kitty
       noctalia
+      tinty
     ];
 
     file.xdg_config."umbriel/config.toml".source = ./config.toml;

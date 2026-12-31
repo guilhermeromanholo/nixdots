@@ -1,5 +1,26 @@
 {
-  flake.modules.nixos.nix = {
+  flake.modules.nixos.core = {
+    boot.loader.systemd-boot.enable = true;
+    boot.loader.efi.canTouchEfiVariables = true;
+
+    services.fwupd.enable = true;
+    hardware.enableRedistributableFirmware = true;
+
+    time.timeZone = "America/Sao_Paulo";
+    i18n.defaultLocale = "pt_BR.UTF-8";
+
+    networking = {
+      networkmanager = {
+        enable = true;
+        dns = "none";
+      };
+
+      nameservers = [
+        "9.9.9.9"
+        "149.112.112.112"
+      ];
+    };
+
     nix.settings = {
       # Optimise store creating hard
       # links for identical contents

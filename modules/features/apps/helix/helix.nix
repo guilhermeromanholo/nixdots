@@ -1,14 +1,19 @@
+{ self, ... }:
 {
-  flake.modules.maid.helix = { pkgs, ... }: {
-    packages = with pkgs; [
-      ty
-      nixd
-      helix
-    ];
+  flake.modules.maid.helix =
+    { pkgs, ... }:
+    {
+      imports = [ self.modules.maid.tinty ];
 
-    file.xdg_config = {
-      "helix/config.toml".source = ./config.toml;
-      "helix/languages.toml".source = ./languages.toml;
+      packages = with pkgs; [
+        ty
+        nixd
+        helix
+      ];
+
+      file.xdg_config = {
+        "helix/config.toml".source = ./config.toml;
+        "helix/languages.toml".source = ./languages.toml;
+      };
     };
-  };
 }

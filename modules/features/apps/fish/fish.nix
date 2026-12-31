@@ -1,7 +1,10 @@
+{ self, ... }:
 {
   flake.modules.maid.fish =
     { pkgs, ... }:
     {
+      imports = [ self.modules.maid.tinty ];
+
       packages = with pkgs; [
         bat
         eza

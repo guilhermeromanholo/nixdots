@@ -1,7 +1,10 @@
+{ self, ... }:
 {
   flake.modules.maid.kitty =
     { pkgs, ... }:
     {
+      imports = [ self.modules.maid.tinty ];
+
       packages = with pkgs; [
         kitty
       ];

@@ -2,22 +2,16 @@
 {
   flake.modules.nixos.workstation = {
     imports = with self.modules.nixos; [
-      # Role
-      base
-
       # System
-      boot
-      firmware
-
-      # Programs
-      greeter
-      umbriel
-
-      # Service
+      core
       podman
       openssh
       pipewire
       printing
+
+      # Programs
+      greeter
+      umbriel
     ];
   };
 }

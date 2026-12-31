@@ -1,9 +1,14 @@
+{ self, ... }:
 {
-  flake.modules.maid.noctalia = { pkgs, ... }: {
-    packages = with pkgs; [
-      noctalia
-    ];
+  flake.modules.maid.noctalia =
+    { pkgs, ... }:
+    {
+      imports = [ self.modules.maid.tinty ];
 
-    file.xdg_config."noctalia/config.toml".source = ./config.toml;
-  };
+      packages = with pkgs; [
+        noctalia
+      ];
+
+      file.xdg_config."noctalia/config.toml".source = ./config.toml;
+    };
 }
