@@ -3,6 +3,9 @@ mode = "dark"
 source = "custom"
 custom_palette = "tinty"
 
+[shell.greeter_sync]
+auto_sync = true
+
 [bar.default]
 position = "top"
 capsule = true
