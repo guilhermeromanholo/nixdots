@@ -9,14 +9,14 @@ schemes = ["base16-gruvbox-dark-medium", "base16-nord"]
 
 [[items]]
 name = "tinted-kitty"
-path = "https://github.com/tinted-theming/tinted-terminal"
+path = "~/.local/share/tinted-theming/tinty/repos/tinted-kitty"
 themes-dir = "themes/kitty"
 supported-systems = ["base16", "base24"]
 hook = "mkdir -p ~/.config/kitty && cp -f \"$TINTY_THEME_FILE_PATH\" ~/.config/kitty/colors.conf && (pkill -USR1 kitty >/dev/null 2>&1 || true)"
 
 [[items]]
 name = "tinted-helix"
-path = "https://github.com/tinted-theming/tinted-helix"
+path = "~/.local/share/tinted-theming/tinty/repos/tinted-helix"
 themes-dir = "themes"
 supported-systems = ["base16", "base24"]
 hook = "mkdir -p ~/.config/helix/themes && cp -f \"$TINTY_THEME_FILE_PATH\" ~/.config/helix/themes/tinted.toml && (pkill -USR1 hx >/dev/null 2>&1 || true)"
