@@ -10,6 +10,8 @@
 
       enable_audio_bell no
       confirm_os_window_close 0
+
+      globinclude colors.conf
     '';
   };
 }

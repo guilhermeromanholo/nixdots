@@ -1,6 +1,7 @@
 [theme]
 mode = "dark"
-builtin = "gruvbox"
+source = "custom"
+custom_palette = "tinty"
 
 [bar.default]
 position = "top"

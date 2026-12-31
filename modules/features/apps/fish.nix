@@ -11,6 +11,8 @@
 
     file.xdg_config."fish/config.fish".text = ''
       if status is-interactive
+        set -gx BAT_THEME "ansi"
+
         ${lib.getExe pkgs.atuin} init fish | source
         ${lib.getExe pkgs.zoxide} init fish | source
 

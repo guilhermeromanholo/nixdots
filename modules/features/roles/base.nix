@@ -5,6 +5,7 @@
       nix
       locale
       network
+      tinty
     ];
   };
 }

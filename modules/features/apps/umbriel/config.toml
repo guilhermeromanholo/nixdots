@@ -1,3 +1,6 @@
+[include.optional]
+files = ["colors.toml"]
+
 [general]
 mod_key = "Super"
 autostart = ["noctalia"] 

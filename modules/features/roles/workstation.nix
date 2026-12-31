@@ -10,7 +10,7 @@
       firmware
 
       # Programs
-      # greeter
+      greeter
       umbriel
 
       # Service

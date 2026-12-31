@@ -179,7 +179,58 @@
         "import-tree": "import-tree",
         "nix-maid": "nix-maid",
         "nixpkgs": "nixpkgs_2",
+        "tinted-helix": "tinted-helix",
+        "tinted-schemes": "tinted-schemes",
+        "tinted-terminal": "tinted-terminal",
         "treefmt-nix": "treefmt-nix"
+      }
+    },
+    "tinted-helix": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1776754714,
+        "narHash": "sha256-E3OAK27smtATTmX45uoTSRsVD+Y+ZiVVfgM/tjpbtYg=",
+        "owner": "tinted-theming",
+        "repo": "tinted-helix",
+        "rev": "4d508123037e7851ad36ebf7d9c48b0e9e1eb581",
+        "type": "github"
+      },
+      "original": {
+        "owner": "tinted-theming",
+        "repo": "tinted-helix",
+        "type": "github"
+      }
+    },
+    "tinted-schemes": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796070747,
+        "narHash": "sha256-aN2/dKjE+lLJN/2z+igmUU17+df9ayfnqeqQqQsw80E=",
+        "owner": "tinted-theming",
+        "repo": "schemes",
+        "rev": "6f92e2d42f1ecff784a7a7b2e1dc9da00a97b8b6",
+        "type": "github"
+      },
+      "original": {
+        "owner": "tinted-theming",
+        "repo": "schemes",
+        "type": "github"
+      }
+    },
+    "tinted-terminal": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795927259,
+        "narHash": "sha256-654ItrbTPA0a9Bj9bHwvqVWUieg+x5SlFFNp6DRjM3U=",
+        "owner": "tinted-theming",
+        "repo": "tinted-terminal",
+        "rev": "04fabf362fcee067ddf9dac1788178e398769738",
+        "type": "github"
+      },
+      "original": {
+        "owner": "tinted-theming",
+        "repo": "tinted-terminal",
+        "type": "github"
       }
     },
     "treefmt-nix": {
