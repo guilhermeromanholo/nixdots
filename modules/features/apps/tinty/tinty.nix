@@ -38,7 +38,6 @@
       systemd.services.tinty-init = {
         description = "Initialize Tinty color scheme";
         wantedBy = [ "default.target" ];
-        after = [ "maid-activation.service" ];
         before = [ "graphical-session-pre.target" ];
         path = [
           pkgs.tinty

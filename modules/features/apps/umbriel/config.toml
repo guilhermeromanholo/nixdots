@@ -3,7 +3,7 @@ files = ["colors.toml"]
 
 [general]
 mod_key = "Super"
-autostart = ["noctalia"] 
+autostart = ["noctalia", "bash ~/.config/tinted-theming/tinty/wallpaper.sh --wait"] 
 
 [keybinds]
 # Launch apps

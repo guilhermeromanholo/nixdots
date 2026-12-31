@@ -33,4 +33,4 @@ name = "noctalia"
 path = "~/.local/share/tinted-theming/tinty/repos/noctalia"
 themes-dir = "themes"
 supported-systems = ["base16", "base24"]
-hook = "mkdir -p ~/.config/noctalia/palettes && cp -f \"$TINTY_THEME_FILE_PATH\" ~/.config/noctalia/palettes/tinty.json && if command -v noctalia >/dev/null 2>&1; then noctalia msg config-set theme.mode \"${TINTY_SCHEME_VARIANT:-dark}\" >/dev/null 2>&1 || true; noctalia msg config-reload >/dev/null 2>&1 || true; fi"
+hook = "mkdir -p ~/.config/noctalia/palettes && cp -f \"$TINTY_THEME_FILE_PATH\" ~/.config/noctalia/palettes/tinty.json && if command -v noctalia >/dev/null 2>&1; then noctalia msg config-set theme.mode \"${TINTY_SCHEME_VARIANT:-dark}\" >/dev/null 2>&1 || true; noctalia msg color-scheme-set custom tinty >/dev/null 2>&1 || true; noctalia msg config-reload >/dev/null 2>&1 || true; fi"
